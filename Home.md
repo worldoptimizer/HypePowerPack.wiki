@@ -1,6 +1,6 @@
 ## Welcome to the HypePowerPack wiki!
 
-This place is still in very basicly and mainly my notepad:
+This place is still in very basic shape and mainly my notepad:
 
 Compilation with closure
 * https://developers.google.com/closure/compiler/docs/api-ref
