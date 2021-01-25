@@ -1,4 +1,4 @@
-Welcome to the HypePowerPack wiki!
+## Welcome to the HypePowerPack wiki!
 
 This place is still in very basicly and mainly my notepad:
 
